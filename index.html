@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>エグゼクティブスタイル - ビジネスマン向け高級用品専門店</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FHDDH3YLFM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-FHDDH3YLFM');
+  </script>
+
+  <style>
+    /* ==========================
+       ベース設定
+    ========================== */
+    body {
+      font-family: "Hiragino Sans", "Noto Sans JP", sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      color: #2c3e50;
+      line-height: 1.7;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+
+    a { color: #1a365d; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ==========================
+       ヘッダー
+    ========================== */
+    header {
+      background: linear-gradient(135deg, #1a365d, #2c5282);
+      border-bottom: 1px solid #2d3748;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      margin: 0;
+      color: white;
+      font-weight: 600;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav li { font-size: 0.95rem; }
+    nav a { color: white; }
+
+    /* ==========================
+       メインビジュアル
+    ========================== */
+    .hero {
+      position: relative;
+      height: 60vh;
+      background: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1500') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(26, 54, 93, 0.6);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h2 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    .hero a {
+      background: #1a365d;
+      color: white;
+      padding: 12px 32px;
+      border-radius: 30px;
+      font-weight: bold;
+      border: 2px solid white;
+      transition: all 0.3s ease;
+    }
+    .hero a:hover {
+      background: white;
+      color: #1a365d;
+      text-decoration: none;
+    }
+
+    /* ==========================
+       セクション共通
+    ========================== */
+    section {
+      background: white;
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 60px 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 1.6rem;
+      position: relative;
+    }
+
+    section h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: #1a365d;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    /* ==========================
+       サービス紹介
+    ========================== */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      text-align: center;
+    }
+
+    .service-item img {
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .service-item h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    /* ==========================
+       商品セクション
+    ========================== */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      border: 1px solid #eee;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #fafafa;
+      transition: transform 0.2s ease;
+    }
+
+    .product:hover { transform: translateY(-3px); }
+
+    .product img { width: 100%; }
+    .product-content { padding: 20px; }
+    .product-content h3 { margin: 0 0 10px; font-size: 1.1rem; }
+    .price { color: #c00; font-weight: bold; margin-bottom: 10px; }
+
+    .btn {
+      display: inline-block;
+      background: #1a365d;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+    }
+    .btn:hover { background: #2c5282; }
+
+    /* ==========================
+       お問い合わせ
+    ========================== */
+    .cta {
+      text-align: center;
+      background: linear-gradient(135deg, #1a365d, #2c5282);
+      color: white;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 15px;
+      background: white;
+      color: #1a365d;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+    .cta a:hover {
+      background: #f7fafc;
+      transform: translateY(-2px);
+    }
+
+    /* ==========================
+       フッター
+    ========================== */
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #333;
+      color: #ccc;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ヘッダー -->
+  <header>
+    <h1>エグゼクティブスタイル</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">会社概要</a></li>
+        <li><a href="#service">サービス</a></li>
+        <li><a href="#products">商品</a></li>
+        <li><a href="cart.html">カート</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- メインビジュアル -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>エグゼクティブの品格を、あなたのスタイルに。</h2>
+      <p>ビジネスエリートのための高級用品で、成功への道を歩みましょう。</p>
+      <a href="#products">商品を見る</a>
+    </div>
+  </section>
+
+  <!-- サービス紹介 -->
+  <section id="service">
+    <h2>私たちのサービス</h2>
+    <div class="services">
+      <div class="service-item">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600" alt="カスタムメイド">
+        <h3>カスタムメイド</h3>
+        <p>お客様のご要望に合わせたオーダーメイドのビジネス用品を提供。</p>
+      </div>
+      <div class="service-item">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600" alt="品質管理">
+        <h3>品質管理</h3>
+        <p>厳選された素材と職人の技術で、最高品質のビジネス用品を提供。</p>
+      </div>
+      <div class="service-item">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600" alt="アフターサービス">
+        <h3>アフターサービス</h3>
+        <p>購入後のメンテナンスから修理まで、充実したサポート体制。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 商品セクション -->
+  <section id="products">
+    <h2>おすすめ商品</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600" alt="イタリア製ビジネスシューズ">
+        <div class="product-content">
+          <h3>イタリア製ビジネスシューズ</h3>
+          <p class="price">¥89,800（税込）</p>
+          <a class="btn" href="business-shoes.html">詳細を見る</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600" alt="高級レザーバッグ">
+        <div class="product-content">
+          <h3>高級レザーバッグ</h3>
+          <p class="price">¥156,000（税込）</p>
+          <a class="btn" href="leather-bag.html">詳細を見る</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600" alt="エグゼクティブスーツ">
+        <div class="product-content">
+          <h3>エグゼクティブスーツ</h3>
+          <p class="price">¥78,500（税込）</p>
+          <a class="btn" href="executive-suit.html">詳細を見る</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600" alt="高級腕時計">
+        <div class="product-content">
+          <h3>高級腕時計</h3>
+          <p class="price">¥45,200（税込）</p>
+          <a class="btn" href="luxury-watch.html">詳細を見る</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600" alt="ビジネスペンセット">
+        <div class="product-content">
+          <h3>ビジネスペンセット</h3>
+          <p class="price">¥67,300（税込）</p>
+          <a class="btn" href="business-pen.html">詳細を見る</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="cta">
+    <h2>お問い合わせ</h2>
+    <p>ご質問・ご相談はお気軽にご連絡ください。</p>
+    <a href="/contact/">お問い合わせフォームへ</a>
+  </section>
+
+  <!-- フッター -->
+  <footer>
+    <p>© 2025 Executive Style Inc. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
